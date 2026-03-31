@@ -3,7 +3,7 @@
 A simple, responsive, and secure AI chatbot application built with Node.js and the Google Gemini 1.5 Flash API.
 
 ##  Live Demo
-**Check it out here:** [https://mini-chatbot.onrender.com](https://mini-chatbot.onrender.com)
+**Check it out here:** https://mini-chatbot-w94n.onrender.com
 
 #  Gemini AI Chatbot
 
